@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Học online - Lập trình Java</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{position:relative;overflow:hidden;padding:56px 20px 110px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero::before{width:360px;height:360px;top:-140px;left:-100px}
+.hero::after{width:280px;height:280px;bottom:-120px;right:-60px}
+.hero>*{position:relative}
+.hero .btn.sec{background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.5)}
+main.up{margin-top:-64px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:8px}
+.stat{background:#fff;border-radius:16px;padding:18px 12px;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.9rem;color:var(--blue);line-height:1.1}
+.stat small{color:var(--muted);font-weight:600;font-size:.82rem}
+.sec-title{display:flex;align-items:center;gap:10px;font-size:1.3rem}
+.sec-title::before{content:"";width:5px;height:22px;border-radius:3px;background:linear-gradient(var(--blue),var(--blue2))}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.goal{display:flex;gap:12px;align-items:flex-start;background:#f3f8fe;border-radius:12px;padding:14px 16px}
+.goal i{flex:none;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;font-style:normal;display:grid;place-items:center;font-size:.8rem}
+.hocphan{padding:32px;position:relative}
+.hocphan h2{font-size:2rem;color:#13293d;margin-bottom:10px}
+.dd{position:relative;display:block;width:min(100%,420px);margin-top:18px}
+.dd-btn{width:100%;display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:15px 20px;font:inherit;color:var(--text);cursor:pointer;transition:.2s}
+.dd-btn:hover,.dd.open .dd-btn{border-color:var(--blue2);box-shadow:0 0 0 3px rgba(47,127,208,.12)}
+.dd-btn i{font-style:normal;font-size:.75rem}
+.dd-menu{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:14px;box-shadow:0 16px 40px rgba(20,40,70,.22);padding:8px;list-style:none;z-index:15}
+.dd.open .dd-menu{display:block}
+.dd-menu a{display:block;padding:14px 18px;border-radius:10px;text-decoration:none;color:var(--text)}
+.dd-menu a:hover{background:#eef5fc;color:var(--blue)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{background:#fff;border-radius:16px;padding:20px 18px;box-shadow:var(--shadow);position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--orange),#f97316);color:#fff;font-weight:700;margin-bottom:10px}
+.step b{display:block;color:var(--blue);margin-bottom:2px}.step p{color:var(--muted);font-size:.88rem}
+.card.link{display:block}
+.card.link .go{display:inline-block;margin-top:10px;color:var(--blue2);font-weight:600}
+@media(max-width:800px){.stats,.steps{grid-template-columns:1fr 1fr}.goals{grid-template-columns:1fr}.hocphan h2{font-size:1.6rem}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="hoconline.html"><i>☕</i>JavaLearn</a>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="hoconline.html" class="on">Học online</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <span class="tag">☕ Môn Lập trình Java</span>
+  <h1>Học lập trình Java online</h1>
+  <p>Bài giảng từng chương, bài tập 4 mức độ kèm lời giải, cùng hệ thống kiểm tra, thi và chấm điểm trực tiếp ngay trên trình duyệt.</p>
+  <a class="btn" href="chuong.html?c=1">Bắt đầu học</a> <a class="btn sec" href="thuchanh.html">Vào phần kiểm tra</a>
+</section>
+
+<main class="up">
+  <div class="stats">
+    <div class="stat"><b>4</b><small>Chương học</small></div>
+    <div class="stat"><b>16</b><small>Bài tập có lời giải</small></div>
+    <div class="stat"><b>4</b><small>Mức độ dễ → khó</small></div>
+    <div class="stat"><b>5</b><small>Bộ test mỗi bài</small></div>
+  </div>
+
+  <h2 class="sec-title">Tổng quan học phần</h2>
+  <section class="card">
+    <p>Học phần giúp sinh viên nắm vững kiến thức nền tảng của ngôn ngữ Java, từ cú pháp cơ bản đến lập trình hướng đối tượng, đồng thời rèn kỹ năng giải bài tập thông qua hệ thống chấm điểm tự động.</p>
+    <div class="goals">
+      <div class="goal"><i>✔</i><div><b>Nắm cú pháp và tư duy lập trình</b><br><small style="color:var(--muted)">Biến, kiểu dữ liệu, cấu trúc điều khiển</small></div></div>
+      <div class="goal"><i>✔</i><div><b>Làm việc với mảng và chuỗi</b><br><small style="color:var(--muted)">Duyệt, tìm kiếm, xử lý dữ liệu</small></div></div>
+      <div class="goal"><i>✔</i><div><b>Hiểu lập trình hướng đối tượng</b><br><small style="color:var(--muted)">Lớp, đối tượng, kế thừa, đa hình</small></div></div>
+      <div class="goal"><i>✔</i><div><b>Luyện tập và tự đánh giá</b><br><small style="color:var(--muted)">Kiểm tra, thi và nhận điểm ngay</small></div></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">Các chương học phần</h2>
+  <section class="card hocphan">
+    <h2>Học phần</h2>
+    <p>Chọn chương để học lý thuyết và luyện bài tập.</p>
+    <div class="dd" id="dd">
+      <button type="button" class="dd-btn" id="ddBtn" aria-haspopup="listbox" aria-expanded="false"><span>Chọn chương</span><i>▾</i></button>
+      <ul class="dd-menu" id="ddMenu" role="listbox"></ul>
+    </div>
+  </section>
+
+  <h2 class="sec-title">Lộ trình học</h2>
+  <div class="steps">
+    <div class="step"><b>Đọc lý thuyết</b><p>Nắm bài giảng và ví dụ mã nguồn của chương.</p></div>
+    <div class="step"><b>Làm bài tập</b><p>4 mức độ từ dễ đến khó để luyện tập.</p></div>
+    <div class="step"><b>Xem lời giải</b><p>Đối chiếu với lời giải mẫu của từng bài.</p></div>
+    <div class="step"><b>Kiểm tra, thi</b><p>Nộp bài và nhận điểm chấm trực tiếp.</p></div>
+  </div>
+
+  <h2 class="sec-title">Kiểm tra</h2>
+  <div class="grid">
+    <a class="card link" href="thuchanh.html"><div class="ic">✅</div><h3>Kiểm tra</h3><p>Sinh viên nhập họ tên, Mã SV và chọn 1 bài tập do giáo viên giao.</p><span class="go">Làm kiểm tra →</span></a>
+    <a class="card link" href="thuchanh.html"><div class="ic">🏆</div><h3>Thi</h3><p>Chọn 2 đến 3 bài tập trong đề thi, nộp bài và nhận điểm ngay.</p><span class="go">Vào phòng thi →</span></a>
+    <a class="card link" href="thuchanh.html"><div class="ic">👨‍🏫</div><h3>Dành cho giáo viên</h3><p>Tạo bài tập và bộ test, giao đề, theo dõi kết quả chấm điểm trực tiếp.</p><span class="go">Quản lý →</span></a>
+  </div>
+</main>
+<footer>© JavaLearn – Tống Xuân Quân – 241A290044</footer>
+<script src="data.js"></script>
+<script>
+const dd = document.getElementById('dd'), btn = document.getElementById('ddBtn');
+document.getElementById('ddMenu').innerHTML = CHAPTERS.map(c =>
+  `<li><a href="chuong.html?c=${c.id}">Chương ${c.id}: ${c.title}</a></li>`).join('');
+const closeDD = () => { dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+btn.addEventListener('click', e => { e.stopPropagation(); btn.setAttribute('aria-expanded', dd.classList.toggle('open')); });
+document.addEventListener('click', closeDD);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDD(); });
+</script>
+</body>
+</html>
